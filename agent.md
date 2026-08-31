@@ -1,21 +1,35 @@
-# Agent Guide
+# 项目 Agent 上下文
 
-This repository is a minimal test project for Cursor Cloud Agents.
+本文件是本仓库 **Agents 的上下文文件**。Agent 在处理本仓库相关任务时，应优先阅读并遵循本文内容。
 
-## Goals
+## 文件用途
 
-- Keep changes small and focused.
-- Match existing conventions in the repo.
-- Commit with clear, descriptive messages.
+- 提供项目背景、约定与工作方式，作为 Agent 的持久上下文
+- 补充单次对话中未说明的规则，减少重复说明
+- 随项目演进更新；有变更时以本文件为准
 
-## Workflow
+## 项目概况
 
-1. Create a feature branch from `main`.
-2. Make the requested change.
-3. Commit and push.
-4. Open a pull request when appropriate.
+- 仓库名：`test-agents`
+- 用途：用于测试 Cursor Cloud Agent 的最小化仓库
+- 当前状态：无应用代码、无依赖与构建步骤，以文档与 Git 工作流为主
 
-## Notes
+## Agent 工作约定
 
-- There is no application code or build step yet.
-- Prefer updating existing files over adding unnecessary new ones.
+1. **范围**：只做用户请求相关的最小改动，不顺带重构无关代码
+2. **风格**：与现有文件保持一致；新增内容应简洁、可执行
+3. **分支**：从 `main` 创建功能分支，命名使用 `cursor/<描述>-b3f2`
+4. **提交**：信息清晰，说明改了什么、为什么改
+5. **PR**：完成改动后推送并创建或更新 Pull Request
+
+## 仓库结构
+
+```
+.
+├── readme.md    # 项目说明（极简）
+└── agent.md     # 本文件：Agent 上下文
+```
+
+## 维护说明
+
+当项目增加代码、工具链或协作规则时，请同步更新本文件，确保 Agents 始终获得准确的项目上下文。
